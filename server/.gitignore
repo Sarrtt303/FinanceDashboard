@@ -1,0 +1,17 @@
+# Ignore all log files
+*.log
+
+# Ignore build directories
+build/
+dist/
+
+# Ignore OS and IDE specific files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Ignore environment variables and secrets
+.env
+config.json   
+node_modules/
